@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Подарки из Steam</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="logo">🎁</div>
+    <div>
+      <h1 id="title">Подарки из Steam</h1>
+      <div class="sub" id="subtitle">марафон прохождения подаренных игр</div>
+    </div>
+  </div>
+  <div class="summary" id="summary"></div>
+  <div class="top-actions" id="topActions"></div>
+</header>
+
+<main>
+  <section id="hero" class="hero"></section>
+
+  <section class="block">
+    <div class="block-head">
+      <h2>Очередь прохождения</h2>
+      <div class="filters" id="filters"></div>
+    </div>
+    <div class="queue" id="queue"></div>
+  </section>
+
+  <section class="block">
+    <div class="block-head"><h2>Кто что подарил</h2></div>
+    <div class="givers" id="givers"></div>
+  </section>
+</main>
+
+<footer id="footer"></footer>
+
+<div class="modal" id="modal" hidden></div>
+<div class="lightbox" id="lightbox" hidden></div>
+<div class="toast" id="toast" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>
